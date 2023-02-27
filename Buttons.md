@@ -1,5 +1,5 @@
 <h2>Buttons</h2>
-<h3>Edit</h3>
+<h3>Edit **</h3>
 Allows you to add your own responses/bash commands
 <h3>Info</h3>
 Basically an instruction manual
@@ -13,3 +13,6 @@ Opens UC37software Github repository
 Opens UC37skills Github repository
 <h3>UC37 logo</h3>
 Press this button to speak voice commands
+<br>
+<br>
+<h6>**Input must be in all lowercase</h4>
