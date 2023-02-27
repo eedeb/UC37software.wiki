@@ -11,3 +11,7 @@ Tells the time
 Makes him mad (to make him happy again, apologize)
 <h3>General Compliments</h3>
 Makes him happy
+<h3>Note</h3>
+If you type the @ sign and then text, it will run the text like a voice command.
+<br>
+Example: typing "@ hello" is the equivalent of saying "hello" to UC37
