@@ -7,6 +7,8 @@ Kills a process
 Tells a joke
 <h3>Time</h3>
 Tells the time
+<h3>Google Search</h3>
+Say "Google Search" and then say wahat you want to search
 <h3>General Insults</h3>
 Makes him mad (to make him happy again, apologize)
 <h3>General Compliments</h3>
