@@ -3,6 +3,8 @@
 Spell words
 <h3>Kill</h3>
 Kills a process
+<h3>Run</h3>
+Runs a command
 <h3>Joke</h3>
 Tells a joke
 <h3>Time</h3>
