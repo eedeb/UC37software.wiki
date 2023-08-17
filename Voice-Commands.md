@@ -5,6 +5,8 @@ Spell words
 Kills a process
 <h3>Run</h3>
 Runs a command
+<h3>Voice Type</h3>
+Allows the user to type with their voice.
 <h3>Joke</h3>
 Tells a joke
 <h3>Time</h3>
