@@ -1,9 +1,9 @@
 <h2>Useful Commands:</h2>
 <h3>Spell</h3>
 Spell words
-<h3>Kill</h3>
+<h3>Kill/Close</h3>
 Kills a process
-<h3>Run</h3>
+<h3>Run/Open</h3>
 Runs a command
 <h3>Voice Type</h3>
 Allows the user to type with their voice.
