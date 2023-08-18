@@ -15,4 +15,3 @@ Opens UC37skills Github repository
 Press this button to speak voice commands
 <br>
 <br>
-<h6>**Input must be in all lowercase</h4>
